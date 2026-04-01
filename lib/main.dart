@@ -8,9 +8,10 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       home: Scaffold(
         appBar: AppBar(
-          backgroundColor: Colors.blue[800],
+          backgroundColor: const Color.fromARGB(255, 235, 3, 3),
           leading: Icon(Icons.home),
           title: Text('Berita Terkini'),
         ),
@@ -36,7 +37,7 @@ class HomePage extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Image.network(
-                        'https://awsimages.detik.net.id/community/media/visual/2026/03/04/pohon-tumbang-di-jalan-soekarno-hatta-bandung-rabu-432026-1772609720219_169.jpeg?w=700&q=90',
+                        'https://picsum.photos/id/180/700/400',
                         fit: BoxFit.cover,
                       ),
                       Padding(
@@ -44,18 +45,16 @@ class HomePage extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            // Judul Berita
                             Text(
-                              'Pohon Tumbang di Jalan Soekarno Hatta Bandung, Lalin Sempat Tersendat',
+                              'Pameran Teknologi Terbesar TechExpo 2026 Resmi Dibuka di Jakarta',
                               style: TextStyle(
                                 fontSize: 18,
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
                             SizedBox(height: 8),
-                            // Isi Berita
                             Text(
-                              'Hujan deras mengguyur wilayah Kota Bandung pada Rabu (4/3/2026) siang. Cuaca ekstrem ini turut disertai angin kencang dan sambaran petir. Dampaknya, pohon tumbang dilaporkan terjadi di beberapa titik di Kota Bandung, salah satunya di Jalan Soekarno-Hatta arah Cibiru, tepatnya di dekat Apartemen Panoramic. Arus lalu lintas sempat tersendat akibat kejadian ini. Sumber : https://www.detik.com/jabar/berita/d-8383772/pohon-tumbang-di-jalan-soekarno-hatta-bandung-lalin-sempat-tersendat.',
+                              'Pameran teknologi tahunan terbesar, TechExpo 2026, resmi dibuka hari ini di Jakarta Convention Center. Acara ini memamerkan berbagai inovasi terbaru mulai dari kecerdasan buatan (AI), robotika, hingga perangkat rumah pintar masa depan. Ribuan pengunjung antusias mencoba berbagai gadget canggih yang dipamerkan oleh perusahaan teknologi global maupun karya anak bangsa.',
                               textAlign: TextAlign.justify,
                             ),
                           ],
@@ -65,7 +64,6 @@ class HomePage extends StatelessWidget {
                   ),
                 ),
                 SizedBox(height: 20),
-
                 Row(
                   children: [
                     Text(
@@ -78,12 +76,10 @@ class HomePage extends StatelessWidget {
                   ],
                 ),
                 SizedBox(height: 10),
-
                 ListView(
                   shrinkWrap: true,
                   physics: NeverScrollableScrollPhysics(),
                   children: [
-                    // 1
                     Card(
                       child: Padding(
                         padding: EdgeInsets.all(10),
@@ -91,18 +87,17 @@ class HomePage extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              'Budi Santoso',
+                              'Rizki Pratama',
                               style: TextStyle(fontWeight: FontWeight.bold),
                             ),
                             SizedBox(height: 4),
                             Text(
-                              'Semoga tidak ada korban jiwa. Hujan siang ini memang sangat deras ditambah anginnya kencang banget.',
+                              'Wah, keren banget! Sayang lagi nggak di Jakarta jadi nggak bisa mampir langsung.',
                             ),
                           ],
                         ),
                       ),
                     ),
-                    // 2
                     Card(
                       child: Padding(
                         padding: EdgeInsets.all(10),
@@ -110,18 +105,17 @@ class HomePage extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              'Asep Mulyana',
+                              'Siti Nurhaliza',
                               style: TextStyle(fontWeight: FontWeight.bold),
                             ),
                             SizedBox(height: 4),
                             Text(
-                              'Tadi saya lewat sana, macetnya panjang banget gara-gara dahan pohonnya menutupi hampir setengah jalan.',
+                              'Ada info harga tiket masuknya nggak ya? Pengen banget lihat pameran robot AI.',
                             ),
                           ],
                         ),
                       ),
                     ),
-                    // 3
                     Card(
                       child: Padding(
                         padding: EdgeInsets.all(10),
@@ -129,18 +123,17 @@ class HomePage extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              'Rina Kartika',
+                              'Dimas Anggara',
                               style: TextStyle(fontWeight: FontWeight.bold),
                             ),
                             SizedBox(height: 4),
                             Text(
-                              'Mohon dinas terkait segera mengecek dan memangkas pohon-pohon tua yang rawan tumbang di pinggir jalan utama.',
+                              'Semoga inovasi dari startup anak bangsa juga banyak yang dilirik investor di sana!',
                             ),
                           ],
                         ),
                       ),
                     ),
-                    // 4
                     Card(
                       child: Padding(
                         padding: EdgeInsets.all(10),
@@ -148,12 +141,12 @@ class HomePage extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              'Warga Bandung',
+                              'Keluarga Haryanto',
                               style: TextStyle(fontWeight: FontWeight.bold),
                             ),
                             SizedBox(height: 4),
                             Text(
-                              'Cuaca memang lagi ekstrem akhir-akhir ini. Tetap waspada dan hati-hati buat yang sedang berkendara di jalan!',
+                              'Acaranya sampai tanggal berapa nih? Akhir pekan mau ngajak anak-anak ke sana biar nambah wawasan.',
                             ),
                           ],
                         ),
